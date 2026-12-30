@@ -2,7 +2,7 @@
   "name": "yt_trending_pipeline",
   "email_notifications": {
     "on_failure": [
-      "example@gmail.com"
+      "prasathdataengineeringproject@gmail.com"
     ],
     "no_alert_for_skipped_runs": false
   },
